@@ -4,6 +4,8 @@
 
 **BevelPal** replaces Blender's brittle global bevel clamp with **smart per-corner clamping**, an **interactive 3D viewport width handle**, and a **108-profile semantic preset library** across 9 architectural and hard-surface categories. Wide bevels keep expanding cleanly where geometry has room while tight corners stop smoothly right at their local limit—no pinching, no overlap, and no blown-out meshes.
 
+> **Support Development ($0+ Free / $5+ Pro on Gumroad):** BevelPal Free is open-source. If it saves you time in your pipeline, please consider supporting it on [Gumroad ($0+ PWYW)](https://pkrisppy.gumroad.com/l/rpchz) or picking up **[BevelPal Pro ($5+ PWYW)](https://pkrisppy.gumroad.com/l/mmqgw)** — every purchase directly helps support ongoing maintenance and new free 3D tools.
+
 ![BevelPal Interactive Demo](assets/bevelpal-demo.gif)
 
 ---
@@ -30,15 +32,15 @@
 | **Object Mode Non-Destructive `BevelPal` Modifier Sync** | ✅ Included | ✅ Included |
 | **7 Stackable 3D Edge Wear Modifiers** *(Light, Medium, Heavy, Damaged, Chipped, Corroded + Strength)* | Fresh Only | ✅ All 7 + Strength |
 | **Custom Profile Editor & Unlimited User Presets** *(Curve Editor, Live Preview, Save/Delete)* | — | ✅ Included |
-| **Price** | **Free** (`$0+` PWYW on Gumroad / GitHub) | **`$5+` PWYW** on Gumroad |
+| **Price** | **Free** (`$0+` PWYW on [Gumroad](https://pkrisppy.gumroad.com/l/rpchz) / GitHub) | **`$5+` PWYW** on [Gumroad](https://pkrisppy.gumroad.com/l/mmqgw) |
 
-👉 **[Get BevelPal Pro ($5+ PWYW) or Free ($0+ PWYW) on Gumroad](https://pkrisppy.gumroad.com/)**
+👉 **[Get BevelPal Pro ($5+ PWYW)](https://pkrisppy.gumroad.com/l/mmqgw)** · **[Get BevelPal Free ($0+ PWYW) on Gumroad](https://pkrisppy.gumroad.com/l/rpchz)**
 
 ---
 
 ## Installation
 
-1. Download **`bevelpal-v1.0.0.zip`** from the [GitHub Releases](https://github.com/krisppy/BevelPal/releases) page (or via [Gumroad](https://pkrisppy.gumroad.com/)).
+1. Download **`bevelpal-v1.0.0.zip`** from the [GitHub Releases](https://github.com/krisppy/BevelPal/releases) page (or via [Gumroad](https://pkrisppy.gumroad.com/l/rpchz)).
 2. In **Blender 4.2+** (tested on Blender 5.3), open **Edit → Preferences → Get Extensions** (or **Add-ons → Install from Disk...**) and select the `.zip` file.
 3. Enable **BevelPal** in the add-ons list.
 
